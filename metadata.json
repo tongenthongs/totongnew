@@ -1,0 +1,6 @@
+{
+  "name": "Toko Entong",
+  "description": "Top Up Roblox Ga Pake Lama! Layanan Joki & Gamepass Terpercaya dengan UI Glassmorphism modern.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
